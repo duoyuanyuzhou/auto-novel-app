@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "auto-novel-app",
+    "name": "Auto Novel",
     "slug": "auto-novel-app",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -17,7 +17,8 @@
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.unspoken1487.autonovelapp"
     },
     "web": {
       "output": "static",
@@ -37,6 +38,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "5433d811-96c2-428f-9f98-d2244335cbac"
+      }
+    },
+    "owner": "unspoken1487"
   }
 }
